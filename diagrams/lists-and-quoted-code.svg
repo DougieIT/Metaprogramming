@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="544" viewBox="0 0 930 544" role="img"><title>Code as data</title><rect x="0" y="0" width="930" height="544" rx="0" fill="#f6f9fc" stroke="none"/>
+<rect x="30" y="28" width="47" height="34" rx="8" fill="#08755f" stroke="none"/>
+<text x="54" y="51" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="white">02</text>
+<text x="465" y="55" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="28" fill="#163453">Code as data</text>
+<text x="465" y="91" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#435d74">A leading quote keeps Clojure from evaluating the list. You can inspect each item instead.</text>
+<rect x="30" y="122" width="870" height="331" rx="16" fill="white" stroke="#d3dfea"/>
+<text x="260" y="159" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="20" fill="#25619c">Shopping list</text>
+<text x="260" y="194" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="400" font-size="19" fill="#163453">'(:shirt :scarf :book)</text>
+<rect x="93" y="216" width="108" height="47" rx="8" fill="#e7f1fc" stroke="none"/>
+<text x="147" y="246" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="18" fill="#25619c">:shirt</text>
+<rect x="206" y="216" width="108" height="47" rx="8" fill="#e7f1fc" stroke="none"/>
+<text x="260" y="246" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="18" fill="#25619c">:scarf</text>
+<rect x="319" y="216" width="108" height="47" rx="8" fill="#e7f1fc" stroke="none"/>
+<text x="373" y="246" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="18" fill="#25619c">:book</text>
+<text x="670" y="159" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="20" fill="#08755f">Quoted calculation</text>
+<text x="670" y="194" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="400" font-size="19" fill="#163453">'(* 5 4000)</text>
+<rect x="503" y="216" width="108" height="47" rx="8" fill="#dff4ed" stroke="none"/>
+<text x="557" y="246" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="18" fill="#08755f">*</text>
+<rect x="616" y="216" width="108" height="47" rx="8" fill="#dff4ed" stroke="none"/>
+<text x="670" y="246" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="18" fill="#08755f">5</text>
+<rect x="729" y="216" width="108" height="47" rx="8" fill="#dff4ed" stroke="none"/>
+<text x="783" y="246" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="18" fill="#08755f">4000</text>
+<path d="M57 281H873" stroke="#e1e9f1" stroke-width="2" fill="none"/>
+<text x="465" y="313" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="17" fill="#435d74">first</text>
+<text x="260" y="313" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="400" font-size="18" fill="#25619c">:shirt</text>
+<text x="670" y="313" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="400" font-size="18" fill="#08755f">*</text>
+<path d="M57 335H873" stroke="#e1e9f1" stroke-width="2" fill="none"/>
+<text x="465" y="367" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="17" fill="#435d74">rest</text>
+<text x="260" y="367" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="400" font-size="18" fill="#25619c">(:scarf :book)</text>
+<text x="670" y="367" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="400" font-size="18" fill="#08755f">(5 4000)</text>
+<path d="M57 389H873" stroke="#e1e9f1" stroke-width="2" fill="none"/>
+<text x="465" y="421" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="17" fill="#435d74">count</text>
+<text x="260" y="421" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="400" font-size="18" fill="#25619c">3</text>
+<text x="670" y="421" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="400" font-size="18" fill="#08755f">3</text>
+<text x="465" y="505" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#163453">The symbol * is just the first item in the list. No multiplication has taken place.</text>
+</svg>

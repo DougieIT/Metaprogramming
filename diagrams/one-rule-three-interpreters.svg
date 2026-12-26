@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="650" viewBox="0 0 990 650" role="img"><title>One rule, three interpreters</title><desc>A VIP weekend offer requires more than £100 in full-price items. Three interpreters check a checkout, explain eligibility and validate the rule.</desc><rect x="0" y="0" width="990" height="650" rx="0" fill="#f6f9fc" stroke="none"/>
+<text x="495" y="45" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#163453">One rule, three interpreters</text>
+<text x="495" y="77" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#435d74">Who qualifies for the 20% VIP weekend discount?</text>
+<rect x="133" y="102" width="724" height="242" rx="18" fill="white" stroke="#cddbe7"/>
+<path d="M307 211L495 145 683 211M495 145V211M584 278L683 211 772 278" stroke="#94aabd" stroke-width="2" fill="none"/>
+<rect x="448.0" y="125" width="94" height="40" rx="20" fill="#163453" stroke="none"/>
+<text x="495" y="151" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="17" fill="white">:and</text>
+<rect x="254.0" y="191" width="106" height="40" rx="20" fill="#dff4ed" stroke="none"/>
+<text x="307" y="217" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="17" fill="#08755f">:vip?</text>
+<rect x="423.0" y="191" width="144" height="40" rx="20" fill="#dff4ed" stroke="none"/>
+<text x="495" y="217" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="17" fill="#08755f">:weekend?</text>
+<rect x="650.0" y="191" width="66" height="40" rx="20" fill="#163453" stroke="none"/>
+<text x="683" y="217" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="17" fill="white">:&gt;</text>
+<rect x="489.0" y="258" width="190" height="40" rx="20" fill="#dff4ed" stroke="none"/>
+<text x="584" y="284" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="17" fill="#08755f">:full-price-pence</text>
+<rect x="724.0" y="258" width="96" height="40" rx="20" fill="#dff4ed" stroke="none"/>
+<text x="772" y="284" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="17" fill="#08755f">10000</text>
+<text x="495" y="326" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">The rule is stored as data. Each interpreter reads the same tree.</text>
+<path d="M495 344V371M175 395V371H815V395M495 371V395" stroke="#163453" stroke-width="2" fill="none"/>
+<path d="M169 391h12l-6 10Z" fill="#163453"/><rect x="26" y="405" width="298" height="219" rx="16" fill="white" stroke="#d3dfea"/>
+<text x="175" y="441" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#08755f">Evaluator</text>
+<text x="175" y="472" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="16" fill="#163453">Does this cart qualify?</text>
+<path d="M53 488h244" stroke="#e2eaf1" stroke-width="2" fill="none"/>
+<text x="175" y="520" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">A VIP spends £120 on</text>
+<text x="175" y="543" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">full-price items on Sunday.</text>
+<text x="175" y="601" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="18" fill="#08755f">true</text>
+<path d="M489 391h12l-6 10Z" fill="#163453"/><rect x="346" y="405" width="298" height="219" rx="16" fill="white" stroke="#d3dfea"/>
+<text x="495" y="441" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#753cc2">Explainer</text>
+<text x="495" y="472" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="16" fill="#163453">What does the rule mean?</text>
+<path d="M373 488h244" stroke="#e2eaf1" stroke-width="2" fill="none"/>
+<text x="495" y="536" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">VIPs qualify on weekends</text>
+<text x="495" y="559" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">when they spend over £100</text>
+<text x="495" y="582" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">on full-price items.</text>
+<path d="M809 391h12l-6 10Z" fill="#163453"/><rect x="666" y="405" width="298" height="219" rx="16" fill="white" stroke="#d3dfea"/>
+<text x="815" y="441" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#25619c">Validator</text>
+<text x="815" y="472" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="16" fill="#163453">Is the rule well formed?</text>
+<path d="M693 488h244" stroke="#e2eaf1" stroke-width="2" fill="none"/>
+<text x="815" y="520" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">All fields are recognised.</text>
+<text x="815" y="543" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">The comparison uses two</text>
+<text x="815" y="566" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">numbers in pence.</text>
+<text x="815" y="601" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="18" fill="#25619c">Valid rule</text>
+</svg>

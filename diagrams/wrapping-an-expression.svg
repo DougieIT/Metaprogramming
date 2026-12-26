@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="544" viewBox="0 0 930 544" role="img"><title>Building code with a list</title><rect x="0" y="0" width="930" height="544" rx="0" fill="#f6f9fc" stroke="none"/>
+<rect x="30" y="28" width="47" height="34" rx="8" fill="#753cc2" stroke="none"/>
+<text x="54" y="51" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="white">03</text>
+<text x="465" y="55" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="28" fill="#163453">Building code with a list</text>
+<text x="465" y="91" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#435d74">To print the result of a calculation, place the whole expression inside a new list.</text>
+<rect x="30" y="121" width="352" height="329" rx="16" fill="white" stroke="#d3dfea"/>
+<text x="206" y="157" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#163453">Original form</text>
+<text x="206" y="192" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="400" font-size="18" fill="#163453">(def form '(* 5 4000))</text>
+<rect x="548" y="121" width="352" height="329" rx="16" fill="white" stroke="#d3dfea"/>
+<text x="724" y="157" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#163453">Generated form</text>
+<text x="724" y="192" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="400" font-size="18" fill="#163453">(println (* 5 4000))</text>
+<path d="M132 352L206 274 280 352" stroke="#08755f" stroke-width="2" fill="none"/>
+<rect x="168" y="254" width="76" height="40" rx="20" fill="#dff4ed" stroke="#08755f"/>
+<text x="206" y="281" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="20" fill="#08755f">*</text>
+<rect x="94" y="332" width="76" height="40" rx="20" fill="#dff4ed" stroke="#08755f"/>
+<text x="132" y="359" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="20" fill="#08755f">5</text>
+<rect x="242" y="332" width="76" height="40" rx="20" fill="#dff4ed" stroke="#08755f"/>
+<text x="280" y="359" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="20" fill="#08755f">4000</text>
+<path d="M724 253V308" stroke="#753cc2" stroke-width="2" fill="none"/>
+<rect x="662" y="221" width="124" height="40" rx="20" fill="#753cc2" stroke="none"/>
+<text x="724" y="247" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="18" fill="white">println</text>
+<path d="M650 397L724 319 798 397" stroke="#08755f" stroke-width="2" fill="none"/>
+<rect x="686" y="299" width="76" height="40" rx="20" fill="#dff4ed" stroke="#08755f"/>
+<text x="724" y="326" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="20" fill="#08755f">*</text>
+<rect x="612" y="377" width="76" height="40" rx="20" fill="#dff4ed" stroke="#08755f"/>
+<text x="650" y="404" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="20" fill="#08755f">5</text>
+<rect x="760" y="377" width="76" height="40" rx="20" fill="#dff4ed" stroke="#08755f"/>
+<text x="798" y="404" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="20" fill="#08755f">4000</text>
+<rect x="337" y="259" width="256" height="48" rx="12" fill="#eee6fc" stroke="none"/>
+<text x="465" y="289" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="17" fill="#753cc2">(list 'println form)</text>
+<path d="M405 334H518" stroke="#753cc2" stroke-width="2" fill="none"/>
+<path d="M514 327l14 7-14 7Z" fill="#753cc2"/><text x="465" y="491" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#163453">The green subtree stays intact. The new list adds println as its parent.</text>
+<text x="465" y="519" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="17" fill="#163453">Evaluating the generated form prints 20000.</text>
+</svg>

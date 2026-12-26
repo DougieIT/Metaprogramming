@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="726" viewBox="0 0 1110 726" role="img"><title>The syntax tree as data</title><desc>Clojure evaluates (+ 2 3) to 5. Quoting the form preserves its structure. A program can evaluate it, explain it or put the entire form under a new println node.</desc><rect x="0" y="0" width="1110" height="726" rx="0" fill="#f4f7fb" stroke="none"/>
+<text x="555" y="46" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="30" fill="#163453">The syntax tree as data</text>
+<text x="555" y="76" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#435d74">In Clojure, a leading quote gives you <tspan font-weight="700">code as data</tspan> instead of its result.<tspan x="555" y="98">This allows multiple interpretations of the same AST.</tspan></text>
+<rect x="24" y="111" width="290" height="556" rx="18" fill="white" stroke="#dae3ed"/>
+<g transform="translate(24 111)">
+<rect x="26" y="25" width="40" height="27" rx="6" fill="#08755f"/>
+<text x="46" y="44" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="14" fill="white">02</text>
+<text x="80" y="47" font-family="DejaVu Sans" font-weight="700" text-anchor="start" font-size="26" fill="#163453">Functional</text>
+<text x="27" y="82" font-family="DejaVu Sans" font-weight="400" text-anchor="start" font-size="17" fill="#476079">Evaluate the expression</text>
+<path d="M27 104H263" fill="none" stroke="#dbe3ed" stroke-width="2" />
+</g>
+
+<text x="169" y="242" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="22" fill="#08755f">(+ 2 3)</text>
+<path d="M123 322L169 271 215 322" stroke="#08755f" stroke-width="2" fill="none"/>
+<rect x="151" y="253" width="36" height="36" rx="18" fill="#08755f" stroke="none"/>
+<text x="169" y="277" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="19" fill="white">+</text>
+<rect x="105" y="304" width="36" height="36" rx="18" fill="#08755f" stroke="none"/>
+<text x="123" y="328" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="19" fill="white">2</text>
+<rect x="197" y="304" width="36" height="36" rx="18" fill="#08755f" stroke="none"/>
+<text x="215" y="328" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="19" fill="white">3</text>
+<rect x="332" y="111" width="754" height="556" rx="18" fill="white" stroke="#dae3ed"/>
+<g transform="translate(332 111)">
+<rect x="26" y="25" width="40" height="27" rx="6" fill="#753cc2"/>
+<text x="46" y="44" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="14" fill="white">03</text>
+<text x="80" y="47" font-family="DejaVu Sans" font-weight="700" text-anchor="start" font-size="26" fill="#163453">Metaprogramming</text>
+<text x="27" y="82" font-family="DejaVu Sans" font-weight="400" text-anchor="start" font-size="17" fill="#476079">Keep the tree as data to inspect or transform it</text>
+<path d="M27 104H727" fill="none" stroke="#dbe3ed" stroke-width="2" />
+</g>
+
+<text x="709" y="242" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="22" fill="#08755f">(def form '(+ 2 3))</text>
+<path d="M663 322L709 271 755 322" stroke="#08755f" stroke-width="2" fill="none"/>
+<rect x="691" y="253" width="36" height="36" rx="18" fill="#08755f" stroke="none"/>
+<text x="709" y="277" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="19" fill="white">+</text>
+<rect x="645" y="304" width="36" height="36" rx="18" fill="#08755f" stroke="none"/>
+<text x="663" y="328" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="19" fill="white">2</text>
+<rect x="737" y="304" width="36" height="36" rx="18" fill="#08755f" stroke="none"/>
+<text x="755" y="328" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="19" fill="white">3</text>
+<path d="M169 348V408M709 348V377M466 408V377H952V408M709 377V408" stroke="#163453" stroke-width="2" fill="none"/>
+<path d="M163 406h12l-6 9Z" fill="#163453"/><rect x="55" y="420" width="228" height="221" rx="14" fill="#f5f9fd" stroke="none"/>
+<text x="169" y="451" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#25619c">Evaluate</text>
+<text x="169" y="478" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">Built-in evaluator</text>
+<text x="169" y="565" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="36" fill="#163453">5</text>
+<path d="M460 406h12l-6 9Z" fill="#163453"/><rect x="352" y="420" width="228" height="221" rx="14" fill="#f5f9fd" stroke="none"/>
+<text x="466" y="451" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#25619c">Evaluate</text>
+<text x="466" y="478" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">Compute the sum</text>
+<text x="466" y="565" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="36" fill="#163453">5</text>
+<path d="M703 406h12l-6 9Z" fill="#163453"/><rect x="595" y="420" width="228" height="221" rx="14" fill="#f5f9fd" stroke="none"/>
+<text x="709" y="451" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#25619c">Explain</text>
+<text x="709" y="478" text-anchor="middle" font-family="DejaVu Sans" font-weight="400" font-size="16" fill="#435d74">Describe the operation</text>
+<text x="709" y="555" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#163453">“Add 2 and 3.”</text>
+<path d="M946 406h12l-6 9Z" fill="#163453"/><rect x="838" y="420" width="228" height="221" rx="14" fill="#f6f2ff" stroke="none"/>
+<text x="952" y="451" text-anchor="middle" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#753cc2">Transform*</text>
+<text x="952" y="478" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="400" font-size="16" fill="#435d74">(list 'println form)</text>
+<path d="M952 523V546" stroke="#753cc2" stroke-width="2" fill="none"/>
+<rect x="896" y="494" width="112" height="32" rx="16" fill="#753cc2" stroke="none"/>
+<text x="952" y="516" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="17" fill="white">println</text>
+<path d="M906 610L952 559 998 610" stroke="#08755f" stroke-width="2" fill="none"/>
+<rect x="934" y="541" width="36" height="36" rx="18" fill="#08755f" stroke="none"/>
+<text x="952" y="565" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="19" fill="white">+</text>
+<rect x="888" y="592" width="36" height="36" rx="18" fill="#08755f" stroke="none"/>
+<text x="906" y="616" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="19" fill="white">2</text>
+<rect x="980" y="592" width="36" height="36" rx="18" fill="#08755f" stroke="none"/>
+<text x="998" y="616" text-anchor="middle" font-family="DejaVu Sans Mono" font-weight="700" font-size="19" fill="white">3</text>
+<text x="555" y="702" text-anchor="middle" font-family="DejaVu Sans" font-size="16" fill="#435d74"><tspan fill="#753cc2" font-weight="700">* </tspan>The output is itself a program. As a first-class value, it can be stored, passed to functions or transformed again.</text>
+</svg>

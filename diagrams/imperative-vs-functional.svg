@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="914" height="677" viewBox="0 0 914 677" role="img"><title>Imperative vs functional • State and purity</title>
+<rect width="914" height="677" fill="white"/>
+<g>
+<rect x="0" y="0" width="450" height="620" rx="0" fill="#f7f9fc"/>
+<rect x="26" y="25" width="40" height="27" rx="6" fill="#ab490d"/>
+<text x="46" y="44" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="14" fill="white">01</text>
+<text x="80" y="47" font-family="DejaVu Sans" font-weight="700" text-anchor="start" font-size="26" fill="#163453">Imperative</text>
+<text x="27" y="82" font-family="DejaVu Sans" font-weight="400" text-anchor="start" font-size="17" fill="#476079">Read variables from mutable state</text>
+<path d="M27 104H423" fill="none" stroke="#dbe3ed" stroke-width="2" />
+<path d="M145 210L225 145 305 210 M95 275L145 210 195 275" fill="none" stroke="#8da2b4" stroke-width="2" />
+<circle cx="225" cy="145" r="22" fill="#163453" stroke="#163453" stroke-width="2"/>
+<text x="225" y="152" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="white">×</text>
+<circle cx="145" cy="210" r="22" fill="#163453" stroke="#163453" stroke-width="2"/>
+<text x="145" y="217" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="white">+</text>
+<circle cx="305" cy="210" r="22" fill="white" stroke="#163453" stroke-width="2"/>
+<text x="305" y="217" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="#163453">c</text>
+<circle cx="95" cy="275" r="22" fill="white" stroke="#163453" stroke-width="2"/>
+<text x="95" y="282" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="#163453">a</text>
+<circle cx="195" cy="275" r="22" fill="white" stroke="#163453" stroke-width="2"/>
+<text x="195" y="282" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="#163453">b</text>
+<rect x="36" y="361" width="378" height="144" rx="10" fill="#fff0e1"/>
+<path d="M95 299V380" fill="none" stroke="#ab490d" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M90 377h10l-5 8Z" fill="#ab490d"/>
+<rect x="55" y="388" width="80" height="43" rx="10" fill="white"/>
+<text x="95" y="415" font-family="DejaVu Sans Mono" font-weight="700" text-anchor="middle" font-size="16" fill="#ab490d">a = 2</text>
+<path d="M195 299V380" fill="none" stroke="#ab490d" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M190 377h10l-5 8Z" fill="#ab490d"/>
+<rect x="155" y="388" width="80" height="43" rx="10" fill="white"/>
+<text x="195" y="415" font-family="DejaVu Sans Mono" font-weight="700" text-anchor="middle" font-size="16" fill="#ab490d">b = 3</text>
+<path d="M305 234V380" fill="none" stroke="#ab490d" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M300 377h10l-5 8Z" fill="#ab490d"/>
+<rect x="265" y="388" width="80" height="43" rx="10" fill="white"/>
+<text x="305" y="415" font-family="DejaVu Sans Mono" font-weight="700" text-anchor="middle" font-size="16" fill="#ab490d">c = 4</text>
+<text x="225" y="460" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="13" fill="#ab490d">MUTABLE STATE</text>
+<text x="225" y="485" font-family="DejaVu Sans" font-weight="400" text-anchor="middle" font-size="15" fill="#163453">Impure. Results depend on mutable state.</text>
+<rect x="26" y="558" width="398" height="44" rx="8" fill="#163453"/>
+<text x="225" y="586" font-family="DejaVu Sans Mono" font-weight="700" text-anchor="middle" font-size="17" fill="white">(* (+ a b) c)  →  20</text>
+</g><g transform="translate(464 0)">
+<rect x="0" y="0" width="450" height="620" rx="0" fill="#f7f9fc"/>
+<rect x="26" y="25" width="40" height="27" rx="6" fill="#08755f"/>
+<text x="46" y="44" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="14" fill="white">02</text>
+<text x="80" y="47" font-family="DejaVu Sans" font-weight="700" text-anchor="start" font-size="26" fill="#163453">Functional</text>
+<text x="27" y="82" font-family="DejaVu Sans" font-weight="400" text-anchor="start" font-size="17" fill="#476079">Reduce an expression to a value</text>
+<path d="M27 104H423" fill="none" stroke="#dbe3ed" stroke-width="2" />
+<path d="M145 210L225 145 305 210 M95 275L145 210 195 275" fill="none" stroke="#8da2b4" stroke-width="2" />
+<circle cx="225" cy="145" r="22" fill="#163453" stroke="#163453" stroke-width="2"/>
+<text x="225" y="152" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="white">×</text>
+<circle cx="145" cy="210" r="22" fill="#163453" stroke="#163453" stroke-width="2"/>
+<text x="145" y="217" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="white">+</text>
+<circle cx="305" cy="210" r="22" fill="#08755f" stroke="#08755f" stroke-width="2"/>
+<text x="305" y="217" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="white">4</text>
+<circle cx="95" cy="275" r="22" fill="#08755f" stroke="#08755f" stroke-width="2"/>
+<text x="95" y="282" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="white">2</text>
+<circle cx="195" cy="275" r="22" fill="#08755f" stroke="#08755f" stroke-width="2"/>
+<text x="195" y="282" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="white">3</text>
+<path d="M225 295V348" fill="none" stroke="#08755f" stroke-width="2" />
+<path d="M220 344h10l-5 8Z" fill="#08755f"/>
+<text x="243" y="328" font-family="DejaVu Sans" font-weight="700" text-anchor="start" font-size="16" fill="#08755f">2 + 3 = 5</text>
+<path d="M145 463L225 391 305 463" fill="none" stroke="#8da2b4" stroke-width="2" />
+<circle cx="225" cy="391" r="22" fill="#163453" stroke="#163453" stroke-width="2"/>
+<text x="225" y="398" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="white">×</text>
+<circle cx="145" cy="463" r="22" fill="#08755f" stroke="#08755f" stroke-width="2"/>
+<text x="145" y="470" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="white">5</text>
+<circle cx="305" cy="463" r="22" fill="#08755f" stroke="#08755f" stroke-width="2"/>
+<text x="305" y="470" font-family="DejaVu Sans" font-weight="700" text-anchor="middle" font-size="21" fill="white">4</text>
+<text x="225" y="515" font-family="DejaVu Sans" text-anchor="middle" font-size="15" fill="#163453">Pure. The same inputs always produce
+<tspan x="225" y="535">the same result.</tspan></text>
+<rect x="26" y="558" width="398" height="44" rx="8" fill="#163453"/>
+<text x="225" y="586" font-family="DejaVu Sans Mono" font-weight="700" text-anchor="middle" font-size="17" fill="white">(* 5 4)  →  20</text>
+</g>
+<text x="457" y="654" font-family="DejaVu Sans" font-size="16" text-anchor="middle" fill="#163453">Both expressions yield 20 here. Only the one on the left reads mutable state.</text></svg>
