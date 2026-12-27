@@ -3,3 +3,6 @@ hello_world.clj
 .lsp/
 .clj-kondo/
 unused-diagrams/
+.calva/
+.nrepl-port
+.cpcache/

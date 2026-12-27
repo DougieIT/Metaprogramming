@@ -17,12 +17,12 @@
   {:name "Digital gift card" :category :digital-gift-card :price-pence 2500 :clearance? false})
 
 ;; Keep the coupon exactly as entered. nil means no code was supplied.
-;; Timestamps are UTC instants. The zone determines the local checkout date.
-(def first-order
-  {:customer {:customer-name "Doug" :vip? true :order-history [{:order-items [{:product scarf :quantity 1}] :status :completed}]  }
+(def sample-order
+  {:customer {:customer-name "Doug"
+              :vip? true
+              :order-history [{:order-items [{:product scarf :quantity 1}]
+                               :status :completed}]}
    :cart {:order-items [{:product shirt :quantity 5}
-                        {:product scarf :quantity 2}] 
-          :delivery :express 
-          :coupon-code "4STUDENTS"} 
-   :day :sunday
-   })
+                        {:product scarf :quantity 2}]
+          :delivery :express
+          :coupon-code "4STUDENTS"}})

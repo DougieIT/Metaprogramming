@@ -112,6 +112,13 @@ You can pick apart a collection while binding names. This is called *destructuri
   (+ x y))  ; => 7
 ```
 
+The `&` means **bind all remaining elements to the following name**.
+
+```clojure
+(let [[op & args] [:> :full-price-pence 10000]]
+  [op args])  ; => [:> (:full-price-pence 10000)]
+```
+
 ## Conditions
 
 Only `false` and `nil` count as false in a condition. Zero, an empty string and an empty collection all count as true.
